@@ -137,6 +137,7 @@ nav:
   - NeTEx:
       - Overview: standards/netex/index.md
       - Implementations: standards/netex/implementations.md
+      - National Access Node IDs: standards/netex/national-access-node-ids.md
       - FAQ: standards/netex/faq.md
       - Resources: standards/netex/resources.md
 
